@@ -1,0 +1,11 @@
+TASKPRO PUSH NOTIFICATIONS - CLOUDFLARE
+
+Push reminders are sent by a Cloudflare Worker Cron Trigger. The browser does not need to keep the TaskPro tab open after a push subscription has been created.
+
+1. Deploy the Worker and configure the VAPID secrets as described in README.txt.
+2. Open TaskPro over HTTPS.
+3. Click Enable alerts and allow notifications.
+4. Create a task with a future date and time.
+5. Keep the VAPID private key secret. Do not regenerate it after users subscribe unless you are prepared to ask them to subscribe again.
+
+The Worker checks for due tasks once per minute. Actual delivery also depends on the browser, device power/network state, OS notification settings, and the browser push service.

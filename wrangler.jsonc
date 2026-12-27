@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "taskpro-app",
+  "main": "./worker/index.js",
+  "compatibility_date": "2026-12-27",
+  "upload_source_maps": true,
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "taskpro-db",
+      "database_id": "00000000-0000-4000-8000-000000000000"
+    }
+  ],
+  "triggers": {
+    "crons": ["* * * * *"]
+  }
+}
