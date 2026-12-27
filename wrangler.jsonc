@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "taskpro-db",
-      "database_id": "00000000-0000-4000-8000-000000000000"
+      "database_id": "961c464b-5c02-4a71-b328-f14ea5239d9f"
     }
   ],
   "triggers": {
