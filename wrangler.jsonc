@@ -2,7 +2,7 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "taskpro-app",
   "main": "./worker/index.js",
-  "compatibility_date": "2026-12-27",
+  "compatibility_date": "2026-12-25",
   "upload_source_maps": true,
   "assets": {
     "not_found_handling": "single-page-application",
